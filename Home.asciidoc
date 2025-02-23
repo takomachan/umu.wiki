@@ -1,12 +1,12 @@
 = Umu Documents
 
-link:root-jp.html[[Japanease]]
+link:Home-jp.html[[Japanease]]
 
-* link:user-guide-jp.html[Users Gide]
+* Users Gide
 +
 How to use Umu command and the interactive environment
 
-* link:prog-guide-jp.html[Programming Guide]
+* Programming Guide
 +
 How to program using Umu language
 
