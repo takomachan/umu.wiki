@@ -1,5 +1,3 @@
-link:ホーム[[Japanease]]
-
 * Users Gide
 +
 How to use Umu command and the interactive environment
