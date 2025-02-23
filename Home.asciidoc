@@ -1,6 +1,6 @@
 = Umu Documents
 
-link:Home-jp.asciidoc[[Japanease]]
+link:Home[[Japanease]]
 
 * Users Gide
 +
