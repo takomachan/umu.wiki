@@ -1,4 +1,4 @@
-* link:Users-Gide[Users Gide]
+* link:Users-Guide[Users Guide]
 +
 How to use Umu command and the interactive environment
 
