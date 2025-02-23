@@ -1,5 +1,3 @@
-= Umu Documents
-
 link:ホーム[[Japanease]]
 
 * Users Gide
