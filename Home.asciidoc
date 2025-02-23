@@ -1,8 +1,8 @@
-* Users Gide
+* link:Users-Gide[Users Gide]
 +
 How to use Umu command and the interactive environment
 
-* Programming Guide
+* link:Programming-Guide[Programming Guide]
 +
 How to program using Umu language
 
