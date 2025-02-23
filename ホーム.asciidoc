@@ -1,5 +1,3 @@
-= Umu ドキュメント
-
 link:Home[[English]]
 
 * link:ユーザーガイド[ユーザーガイド]
