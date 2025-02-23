@@ -1,12 +1,12 @@
 = Umu ドキュメント
 
-link:Home.html[[English]]
+link:Home.asciidoc[[English]]
 
-* link:UsersGuide-jp.html[ユーザーガイド]
+* link:UsersGuide-jp.asciidoc[ユーザーガイド]
 +
 Umuコマンドと対話環境の使い方
 
-* link:ProgrammingGuide-jp.html[プログラミングガイド]
+* link:ProgrammingGuide-jp.asciidoc[プログラミングガイド]
 +
 Umu言語によるプログラミングの方法
 
@@ -19,5 +19,5 @@ Umu言語によるプログラミングの方法
 Umu言語の仕様
 
 * その他
-** link:DesignBackground-jp.html[言語設計の背景]
+** link:DesignBackground-jp.asciidoc[言語設計の背景]
 
