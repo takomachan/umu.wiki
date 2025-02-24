@@ -1,18 +1,1 @@
-* link:Users-Guide[Users Guide]
-+
-How to use Umu command and the interactive environment
-
-* link:Programming-Guide[Programming Guide]
-+
-How to program using Umu language
-
-* Library Reference
-+
-Standard function library
-
-* Language Reference
-+
-Specification of Umg language
-
-* Others
-** Language design background
+Sorry, empty.
