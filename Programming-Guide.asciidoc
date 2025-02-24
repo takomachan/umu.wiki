@@ -243,42 +243,42 @@ umu:2>
 
 Messages are classified as follows:
 
-- Instance message
-    - Simple instance message
-        - Unary Instance message
-            - [Example] Int#to-s : String
-            - [Example] Bool#not : Bool
-            - [Example] List#join : String
-        - Binary instance message
-            - [Example] Int#+ : Int -> Int
-            - [Example] Int#to : Int -> Interval
-            - [Example] String#^ : String -> String
-            - [Example] List#cons : Top -> List
-            - [Example] List#join-by : String -> String
-            - [Example] Fun#apply : Top -> Top
-        - N-ary instance message
-            - [Example] Int#to-by : Int -> Int -> Interval
-            - [Example] List#foldr : Top -> Fun -> Top
-            - [Example] Fun#apply-binary : Top -> Top -> Top
-            - [Example] Fun#apply-nary : Top -> Top -> Morph -> Top
-    - Keyword instance message
-        - [Example] Int#(to:Int) -> Interval
-        - [Example] Int#(to:Int by:Int) -> Interval
-        - [Example] List#(join:String) -> String
-- Class message
-    - Simple class message
-        - [Example] &Bool.true : Bool
-        - [Example] &Float.nan : Float
-        - [Example] &Some.make : Top -> Some
-        - [Example] &Datum.make : Symbol -> Top -> Datum
-        - [Example] &List.cons : Top -> Morph -> Morph
-        - [Example] &Interval.make : Int -> Int -> Interval
-        - [Example] &Interval.make-by : Int -> Int -> Int -> Interval
-    - Keyword class message
-        - [Example] &Datum.(tag:Symbol contents:Top) -> Datum
-        - [Example] &List.(head:Top tail:Morph) -> Morph
-        - [Example] &Interval.(from:Int to:Int) -> Interval
-        - [Example] &Interval.(from:Int to:Int by:Int) -> Interval
+* Instance message
+** Simple instance message
+*** Unary Instance message
+**** [Example] Int#to-s : String
+**** [Example] Bool#not : Bool
+**** [Example] List#join : String
+*** Binary instance message
+**** [Example] Int#+ : Int -> Int
+**** [Example] Int#to : Int -> Interval
+**** [Example] String#^ : String -> String
+**** [Example] List#cons : Top -> List
+**** [Example] List#join-by : String -> String
+**** [Example] Fun#apply : Top -> Top
+*** N-ary instance message
+**** [Example] Int#to-by : Int -> Int -> Interval
+**** [Example] List#foldr : Top -> Fun -> Top
+**** [Example] Fun#apply-binary : Top -> Top -> Top
+**** [Example] Fun#apply-nary : Top -> Top -> Morph -> Top
+** Keyword instance message
+*** [Example] Int#(to:Int) -> Interval
+*** [Example] Int#(to:Int by:Int) -> Interval
+*** [Example] List#(join:String) -> String
+* Class message
+** Simple class message
+*** [Example] &Bool.true : Bool
+*** [Example] &Float.nan : Float
+*** [Example] &Some.make : Top -> Some
+*** [Example] &Datum.make : Symbol -> Top -> Datum
+*** [Example] &List.cons : Top -> Morph -> Morph
+*** [Example] &Interval.make : Int -> Int -> Interval
+*** [Example] &Interval.make-by : Int -> Int -> Int -> Interval
+** Keyword class message
+*** [Example] &Datum.(tag:Symbol contents:Top) -> Datum
+*** [Example] &List.(head:Top tail:Morph) -> Morph
+*** [Example] &Interval.(from:Int to:Int) -> Interval
+*** [Example] &Interval.(from:Int to:Int by:Int) -> Interval
 
 
 #### Instance message and Class message
@@ -311,14 +311,14 @@ are more readable than simple messages when they involve complex arguments.
 An interval is an object that represents a sequence of integers.
 Similar to list, but with the following differences:
 
-- The elements of a list can be any objects, but the elements of an interval can only be integers.
-- Intervals are memory efficient for long sequence because they consist of only three attributes:
-    - `current`: current value
-    - `stop`: stop value
-    - `step`: step value
-- Intervals can be used not only to represent data, but also to control repetition. For example,
-    - The procedural loop processing `for (i = 1 ; i <= 10 ; i++) { ... }` in C language
-    - uses intervals to `[1 .. 10].for-each { i -> ... }` is written.
+* The elements of a list can be any objects, but the elements of an interval can only be integers.
+* Intervals are memory efficient for long sequence because they consist of only three attributes:
+** `current`: current value
+** `stop`: stop value
+** `step`: step value
+* Intervals can be used not only to represent data, but also to control repetition. For example,
+** The procedural loop processing `for (i = 1 ; i <= 10 ; i++) { ... }` in C language
+** uses intervals to `[1 .. 10].for-each { i -> ... }` is written.
 
 
 
